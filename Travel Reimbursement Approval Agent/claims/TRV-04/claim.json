@@ -1,0 +1,13 @@
+{
+  "claim_id": "TRV-04",
+  "employee_name": "Amit Patel",
+  "department": "Marketing",
+  "expenses": [
+    {
+      "category": "meal",
+      "amount": 1600.00,
+      "description": "Standard dinner during travel",
+      "receipt_attached": true
+    }
+  ]
+}

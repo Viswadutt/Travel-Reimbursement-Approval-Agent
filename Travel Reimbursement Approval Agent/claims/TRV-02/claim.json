@@ -1,0 +1,14 @@
+{
+  "claim_id": "TRV-02",
+  "employee_name": "Jane Smith",
+  "department": "Sales",
+  "expenses": [
+    {
+      "category": "hotel",
+      "amount": 8500.00,
+      "nights": 1,
+      "description": "Business-related stay-Standard room in Mumbai",
+      "receipt_attached": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+"receipt_id": "RCP-112233",
+"claim_id": "TRV-01",
+"vendor_name": "Taj Hotels Private Limited",
+"gstin": "27AAACA1234A1Z5",
+"date": "2026-06-26",
+"amount": 200.00,
+"currency": "USD",
+"category": "hotel",
+"items": [
+{"desc": "Standard room, 1 night", "qty": 1, "price": 200.00}
+],
+"verification_status": "AUTHENTIC"
+}

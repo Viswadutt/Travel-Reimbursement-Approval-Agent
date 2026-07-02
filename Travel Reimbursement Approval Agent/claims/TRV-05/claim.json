@@ -1,0 +1,16 @@
+{
+  "claim_id": "TRV-05",
+  "employee_name": "Priya Singh",
+  "department": "Operations",
+  "purpose": "Site inspection",
+  "expenses": [
+    {
+      "category": "flight",
+      "amount": 6000.00,
+      "description": "Flight to Delhi",
+      "vendor_name": "Fake Air",
+      "gstin": "99FAKEGSTIN0000",
+      "receipt_attached": true
+    }
+  ]
+}

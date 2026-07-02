@@ -1,0 +1,11 @@
+{
+  "receipt_id": "REC-1044",
+  "claim_id": "TRV-03",
+  "category": "hotel",
+  "amount": 4500.00,
+  "vendor_name": "Lemon Tree Hotels",
+  "date": "2026-06-28",
+  "gstin": "36AAFCL1234A1Z1",
+  "verification_status": "Valid",
+  "payment_method": "Corporate Card"
+}

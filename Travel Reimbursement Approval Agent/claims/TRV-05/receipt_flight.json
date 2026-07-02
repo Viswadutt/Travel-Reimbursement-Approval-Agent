@@ -1,0 +1,11 @@
+{
+  "receipt_id": "REC-9999",
+  "claim_id": "TRV-05",
+  "category": "flight",
+  "amount": 6000.00,
+  "vendor_name": "Fake Air",
+  "date": "2026-06-26",
+  "gstin": "99FAKEGSTIN0000",
+  "verification_status": "Unverified",
+  "payment_method": "Personal Card"
+}

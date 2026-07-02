@@ -1,0 +1,10 @@
+{
+  "receipt_id": "REC-8888",
+  "claim_id": "TRV-04",
+  "vendor_name": "Taj Hotels Private Limited",
+  "gstin": "27AAACA1234A1Z5",
+  "date": "2026-06-25",
+  "amount": 1600.00,
+  "category": "meal",
+  "verification_status": "AUTHENTIC"
+}

@@ -1,0 +1,11 @@
+{
+  "receipt_id": "REC-9922",
+  "claim_id": "TRV-02",
+  "category": "hotel",
+  "amount": 8500.00,
+  "vendor_name": "Taj Hotels",
+  "date": "2026-06-25",
+  "gstin": "27AAACA1234A1Z5",
+  "verification_status": "Valid",
+  "payment_method": "Corporate Card"
+}

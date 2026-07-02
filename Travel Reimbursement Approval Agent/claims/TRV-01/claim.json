@@ -1,0 +1,10 @@
+{
+  "claim_id": "TRV-01",
+  "employee_name": "John Doe",
+  "department": "Engineering",
+  "expenses": [
+    {"category": "flight", "amount": 450.00, "description": "Round trip to Hyd", "receipt_attached": true},
+    {"category": "hotel", "amount": 200.00, "nights": 1, "description": "Standard room", "receipt_attached": true}
+    
+  ]
+}

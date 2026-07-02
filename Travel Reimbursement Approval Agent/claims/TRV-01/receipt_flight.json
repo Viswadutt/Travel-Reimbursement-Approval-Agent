@@ -1,0 +1,14 @@
+{
+"receipt_id": "RCP-998877",
+"claim_id": "TRV-01",
+"vendor_name": "Indigo Airlines",
+"gstin": " 27AAACA1234A1Z5",
+"date": "2026-06-25",
+"amount": 450.00,
+"currency": "USD",
+"category": "flight",
+"items": [
+{"desc": "Economy Round Trip", "qty": 1, "price": 450.00}
+],
+"verification_status": "AUTHENTIC"
+}

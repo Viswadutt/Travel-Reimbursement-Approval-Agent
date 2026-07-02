@@ -1,0 +1,30 @@
+{
+  "travel_limits": {
+    "accommodation_per_night": {
+      "tier_1_cities": {
+        "cities": ["Mumbai", "Delhi", "Bengaluru", "Chennai"],
+        "max_limit": 8000
+      },
+      "tier_2_cities": {
+        "cities": ["Pune", "Hyderabad", "Kolkata", "Ahmedabad"],
+        "max_limit": 5000
+      },
+      "other_cities": {
+        "max_limit": 3000
+      }
+    },
+    "meals_daily_cap": {
+      "personal_meals": 1500,
+      "client_entertainment": 4000
+    },
+    "transportation": {
+      "personal_car_mileage_rate_per_km": 12,
+      "personal_car_max_cap": 5000
+    },
+    "flights": {
+      "domestic_max_cap": 25000,
+      "international_max_cap": 75000,
+      "booking_class_allowed": "Economy"
+    }
+  }
+}

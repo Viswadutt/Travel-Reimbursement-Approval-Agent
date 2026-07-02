@@ -1,0 +1,14 @@
+{
+  "claim_id": "TRV-03",
+  "employee_name": "Jane Smith",
+  "department": "Sales",
+  "expenses": [
+    {
+      "category": "hotel",
+      "amount": 4500.00,
+      "nights": 1,
+      "description": "Client meeting stay in Hyderabad",
+      "receipt_attached": true
+    }
+  ]
+}
